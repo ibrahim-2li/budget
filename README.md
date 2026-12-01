@@ -2,7 +2,7 @@
 
 A modern, responsive Budget Application built with Laravel 11, Vue 3, Inertia.js v3, and Tailwind CSS v4.
 
-🌍 **Live Demo:** [https://www.budget-app.site/](https://www.budget-app.site/)
+🌍 **Live Demo:** [http://www.budget-app.site/](http://www.budget-app.site/)
 
 ## Tech Stack
 
